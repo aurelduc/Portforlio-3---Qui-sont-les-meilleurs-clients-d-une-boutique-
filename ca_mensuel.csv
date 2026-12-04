@@ -1,0 +1,300 @@
+annee_mois,pays,zone,ca,nb_factures,nb_clients
+2011-10,Germany,Autres pays,28412.92,56,38
+2011-10,Australia,Autres pays,17150.53,4,2
+2011-10,Spain,Autres pays,7964.94,8,7
+2011-10,EIRE,Autres pays,23802.92,31,2
+2011-10,Netherlands,Autres pays,40378.65,14,4
+2011-10,Channel Islands,Autres pays,2623.32,5,2
+2011-10,Iceland,Autres pays,1294.32,1,1
+2011-11,Belgium,Autres pays,5619.76,11,8
+2011-11,Germany,Autres pays,24195.36,64,43
+2011-11,Netherlands,Autres pays,25640.01,15,4
+2010-12,United Kingdom,Royaume Uni,705311.99,1440,814
+2010-12,Norway,Autres pays,3787.12,2,1
+2010-12,Belgium,Autres pays,1599.91,5,4
+2010-12,Switzerland,Autres pays,1224.92,2,2
+2011-01,Germany,Autres pays,15296.84,31,28
+2011-01,Switzerland,Autres pays,4031.23,3,3
+2011-02,Netherlands,Autres pays,22831.91,5,2
+2011-02,Sweden,Autres pays,469.5,1,1
+2011-02,Cyprus,Autres pays,3998.55,4,4
+2011-02,Denmark,Autres pays,363.22,1,1
+2011-02,Italy,Autres pays,228.0,1,1
+2011-02,France,Autres pays,7687.96,21,17
+2011-03,Finland,Autres pays,4865.62,4,1
+2011-03,Japan,Autres pays,48.9,3,3
+2011-03,Spain,Autres pays,4775.15,8,8
+2011-03,EIRE,Autres pays,18323.17,21,3
+2011-04,France,Autres pays,3899.31,12,12
+2011-04,Australia,Autres pays,421.6,1,1
+2011-04,EIRE,Autres pays,7270.5,11,2
+2011-04,Belgium,Autres pays,1788.48,6,6
+2011-04,USA,Autres pays,383.95,1,1
+2011-05,EIRE,Autres pays,17753.72,22,3
+2011-05,Australia,Autres pays,13638.41,4,2
+2011-05,Channel Islands,Autres pays,914.24,1,1
+2011-07,France,Autres pays,9171.19,22,18
+2011-07,Australia,Autres pays,4964.38,7,3
+2011-07,Belgium,Autres pays,2205.57,5,4
+2011-08,United Kingdom,Royaume Uni,578787.71,1195,833
+2011-08,Channel Islands,Autres pays,4886.88,5,4
+2011-08,Switzerland,Autres pays,4889.89,3,3
+2011-09,EIRE,Autres pays,42323.7,37,2
+2011-12,Portugal,Autres pays,2416.19,4,4
+2011-12,Belgium,Autres pays,1288.73,4,4
+2011-12,Norway,Autres pays,2745.7,3,2
+2011-10,Czech Republic,Autres pays,237.48,1,1
+2011-10,Japan,Autres pays,1948.04,2,2
+2011-11,Cyprus,Autres pays,439.66,1,1
+2010-12,Denmark,Autres pays,1137.5,1,1
+2010-12,Cyprus,Autres pays,1587.07,1,1
+2011-01,Australia,Autres pays,9017.71,9,7
+2011-01,Israel,Autres pays,379.84,1,0
+2011-02,Spain,Autres pays,1722.5,4,4
+2011-03,Poland,Autres pays,317.78,1,1
+2011-03,Switzerland,Autres pays,1590.23,3,3
+2011-04,Japan,Autres pays,6548.5,2,2
+2011-04,Iceland,Autres pays,636.25,1,1
+2011-04,Unspecified,Autres pays,299.1,1,1
+2011-06,Portugal,Autres pays,800.46,3,3
+2011-07,Unspecified,Autres pays,1419.11,4,2
+2011-07,Poland,Autres pays,607.3,2,2
+2011-09,Channel Islands,Autres pays,1323.75,2,2
+2011-04,Poland,Autres pays,705.84,1,1
+2011-05,Italy,Autres pays,587.45,1,1
+2011-09,Sweden,Autres pays,4517.21,3,3
+2011-06,Iceland,Autres pays,382.52,1,1
+2011-09,Italy,Autres pays,279.8,1,1
+2011-12,Channel Islands,Autres pays,198.4,1,1
+2011-10,Denmark,Autres pays,1274.76,3,3
+2010-12,Australia,Autres pays,965.35,3,2
+2011-04,Israel,Autres pays,110.0,1,0
+2011-12,Italy,Autres pays,200.45,1,1
+2010-12,Channel Islands,Autres pays,313.53,1,1
+2011-05,Bahrain,Autres pays,548.4,2,2
+2011-04,Italy,Autres pays,737.83,2,2
+2011-06,Italy,Autres pays,202.07,2,2
+2011-09,Cyprus,Autres pays,196.35,1,1
+2011-09,United Kingdom,Royaume Uni,876076.28,1631,1140
+2011-09,Germany,Autres pays,16549.47,41,31
+2011-10,France,Autres pays,23993.93,33,27
+2011-10,Belgium,Autres pays,5169.38,11,9
+2011-10,USA,Autres pays,2311.2,2,2
+2011-10,Norway,Autres pays,3316.73,5,4
+2011-11,France,Autres pays,29154.42,64,39
+2011-11,Sweden,Autres pays,2322.23,5,5
+2011-11,Malta,Autres pays,288.43,1,1
+2011-11,Japan,Autres pays,8460.08,2,2
+2010-12,Germany,Autres pays,13243.74,29,18
+2010-12,EIRE,Autres pays,9683.26,17,3
+2010-12,France,Autres pays,8530.31,20,15
+2010-12,Finland,Autres pays,652.8,1,1
+2010-12,Portugal,Autres pays,2047.97,6,6
+2011-01,France,Autres pays,16174.12,28,24
+2011-01,Spain,Autres pays,9694.09,8,7
+2011-01,Greece,Autres pays,2661.24,1,1
+2011-01,Lebanon,Autres pays,1693.88,1,1
+2011-02,Belgium,Autres pays,1926.07,8,7
+2011-03,United Kingdom,Royaume Uni,571461.96,1302,879
+2011-03,Germany,Autres pays,12862.69,31,24
+2011-03,Belgium,Autres pays,2994.98,9,8
+2011-04,United Kingdom,Royaume Uni,465383.69,1148,784
+2011-04,Portugal,Autres pays,1687.75,2,2
+2011-04,Switzerland,Autres pays,1756.94,4,2
+2011-04,Brazil,Autres pays,1143.6,1,1
+2011-04,Sweden,Autres pays,649.1,2,2
+2011-05,United Kingdom,Royaume Uni,618265.01,1518,961
+2011-05,Switzerland,Autres pays,3450.01,3,3
+2011-05,Netherlands,Autres pays,28942.88,11,4
+2011-05,Sweden,Autres pays,2641.98,3,2
+2011-06,Cyprus,Autres pays,1109.32,1,1
+2011-06,Malta,Autres pays,703.16,2,1
+2011-06,Canada,Autres pays,1171.46,1,1
+2011-07,EIRE,Autres pays,42238.85,27,3
+2011-08,Belgium,Autres pays,3140.02,9,8
+2011-08,Netherlands,Autres pays,40327.81,7,1
+2011-08,Norway,Autres pays,1505.81,2,2
+2011-08,Malta,Autres pays,1079.0,2,2
+2011-08,Spain,Autres pays,2894.41,9,6
+2011-08,Finland,Autres pays,1096.5,3,2
+2011-09,Poland,Autres pays,489.25,2,2
+2011-09,Spain,Autres pays,4461.24,8,6
+2011-09,Switzerland,Autres pays,7524.86,5,4
+2011-11,Finland,Autres pays,2456.24,8,5
+2011-12,USA,Autres pays,885.24,2,2
+2011-12,EIRE,Autres pays,7140.89,10,1
+2011-01,Iceland,Autres pays,475.39,1,1
+2011-02,Norway,Autres pays,590.9,2,2
+2011-03,Australia,Autres pays,17223.99,3,3
+2011-05,Austria,Autres pays,1049.43,2,2
+2011-06,European Community,Autres pays,387.05,1,1
+2011-06,Switzerland,Autres pays,7544.15,4,4
+2011-06,Denmark,Autres pays,3063.15,3,3
+2011-06,Australia,Autres pays,25187.77,4,2
+2011-08,Iceland,Autres pays,584.91,1,1
+2011-08,Austria,Autres pays,1436.08,2,2
+2011-12,Greece,Autres pays,545.99,1,1
+2011-10,Finland,Autres pays,2266.12,6,5
+2011-10,RSA,Autres pays,1002.31,1,1
+2011-11,Austria,Autres pays,1209.78,2,2
+2011-01,Hong Kong,Autres pays,2230.96,1,0
+2011-02,Portugal,Autres pays,1017.9,2,2
+2011-02,Czech Republic,Autres pays,549.26,1,1
+2011-04,Spain,Autres pays,1645.65,3,3
+2011-04,Austria,Autres pays,584.78,2,2
+2011-08,Hong Kong,Autres pays,2653.95,1,0
+2011-08,Sweden,Autres pays,1150.36,4,4
+2011-09,United Arab Emirates,Autres pays,975.54,1,1
+2011-05,Japan,Autres pays,1351.45,1,1
+2011-06,Unspecified,Autres pays,185.78,1,1
+2011-08,Canada,Autres pays,51.56,1,1
+2011-01,Cyprus,Autres pays,547.5,1,1
+2011-05,Canada,Autres pays,534.24,1,1
+2011-12,Sweden,Autres pays,238.0,1,1
+2011-09,France,Autres pays,21898.04,45,36
+2011-10,United Kingdom,Royaume Uni,911484.05,1789,1228
+2011-10,Portugal,Autres pays,5307.68,8,5
+2011-10,Italy,Autres pays,3329.69,6,5
+2011-11,Norway,Autres pays,5807.5,5,5
+2011-11,Channel Islands,Autres pays,1464.77,3,2
+2011-11,Australia,Autres pays,7242.72,6,3
+2010-12,Spain,Autres pays,1703.73,4,4
+2010-12,Japan,Autres pays,7705.07,3,3
+2011-01,Portugal,Autres pays,3479.71,4,4
+2011-01,Italy,Autres pays,2066.51,3,3
+2011-01,Netherlands,Autres pays,26596.16,5,2
+2011-01,EIRE,Autres pays,21704.19,7,2
+2011-02,EIRE,Autres pays,12038.74,13,2
+2011-02,United Kingdom,Royaume Uni,417959.29,990,678
+2011-02,Germany,Autres pays,8825.05,19,17
+2011-02,Poland,Autres pays,604.05,2,2
+2011-02,Australia,Autres pays,14695.42,5,4
+2011-03,Denmark,Autres pays,3978.99,1,1
+2011-03,Portugal,Autres pays,2520.85,4,4
+2011-03,Netherlands,Autres pays,22206.49,8,4
+2011-04,Germany,Autres pays,10994.79,22,19
+2011-04,Hong Kong,Autres pays,1539.64,1,0
+2011-05,Germany,Autres pays,23501.7,41,27
+2011-05,Spain,Autres pays,2697.6,4,3
+2011-05,Portugal,Autres pays,602.83,1,1
+2011-05,Poland,Autres pays,1402.37,3,3
+2011-06,Germany,Autres pays,12094.35,24,21
+2011-06,Belgium,Autres pays,3848.82,11,11
+2011-06,Netherlands,Autres pays,26753.09,11,5
+2011-06,EIRE,Autres pays,20713.29,26,2
+2011-06,Spain,Autres pays,2717.21,8,8
+2011-06,Channel Islands,Autres pays,2060.03,1,1
+2011-06,Norway,Autres pays,5186.86,3,2
+2011-07,United Kingdom,Royaume Uni,577182.24,1317,856
+2011-07,Spain,Autres pays,7116.77,9,7
+2011-07,Canada,Autres pays,1217.64,1,1
+2011-07,European Community,Autres pays,616.8,1,1
+2011-08,France,Autres pays,12630.96,27,22
+2011-08,Israel,Autres pays,4873.81,1,1
+2011-08,Australia,Autres pays,22489.2,2,2
+2011-09,Unspecified,Autres pays,284.3,1,0
+2011-12,United Kingdom,Royaume Uni,571288.66,744,559
+2011-12,Germany,Autres pays,7024.17,17,12
+2011-12,Spain,Autres pays,288.21,2,2
+2011-12,Netherlands,Autres pays,11728.02,3,1
+2011-10,Sweden,Autres pays,5671.16,2,2
+2010-12,Italy,Autres pays,650.5,2,2
+2011-01,Belgium,Autres pays,1080.2,3,3
+2011-01,Sweden,Autres pays,3286.32,2,2
+2011-02,Israel,Autres pays,779.1,1,1
+2011-03,Norway,Autres pays,345.01,3,1
+2011-03,Austria,Autres pays,1308.12,2,2
+2011-04,Singapore,Autres pays,2118.74,1,1
+2011-04,Channel Islands,Autres pays,243.0,1,1
+2011-06,Hong Kong,Autres pays,618.96,1,0
+2011-07,Portugal,Autres pays,2175.85,3,3
+2011-07,Austria,Autres pays,1111.95,2,2
+2011-12,Finland,Autres pays,1072.76,3,3
+2011-12,Denmark,Autres pays,150.9,1,1
+2011-01,Channel Islands,Autres pays,675.58,1,1
+2011-07,Finland,Autres pays,2436.73,3,3
+2011-08,Poland,Autres pays,361.8,2,2
+2011-02,Channel Islands,Autres pays,1784.71,1,1
+2011-03,Canada,Autres pays,140.54,1,1
+2011-07,Israel,Autres pays,1430.75,1,1
+2011-07,Denmark,Autres pays,358.24,1,1
+2011-09,Finland,Autres pays,905.45,4,4
+2011-02,United Arab Emirates,Autres pays,889.24,1,1
+2011-07,Netherlands,Autres pays,11.02,1,1
+2011-12,Austria,Autres pays,523.2,1,1
+2011-03,Sweden,Autres pays,4680.58,3,2
+2011-04,Greece,Autres pays,509.74,1,1
+2011-12,Iceland,Autres pays,224.82,1,1
+2010-12,Poland,Autres pays,248.16,1,1
+2011-10,Israel,Autres pays,132.18,2,1
+2011-10,Switzerland,Autres pays,7250.73,7,5
+2011-10,Cyprus,Autres pays,4350.32,4,4
+2011-10,Singapore,Autres pays,999.26,1,1
+2011-10,Austria,Autres pays,923.78,1,1
+2011-10,Hong Kong,Autres pays,734.52,2,0
+2011-11,United Kingdom,Royaume Uni,1280862.64,2481,1503
+2011-11,EIRE,Autres pays,29813.43,42,2
+2011-11,Portugal,Autres pays,2295.3,9,7
+2011-11,Switzerland,Autres pays,7916.96,5,4
+2011-11,Spain,Autres pays,8025.06,13,12
+2011-11,Denmark,Autres pays,2699.57,2,2
+2011-11,Italy,Autres pays,3875.08,8,8
+2010-12,Lithuania,Autres pays,1661.06,4,1
+2010-12,Sweden,Autres pays,3834.3,2,1
+2010-12,Netherlands,Autres pays,8754.48,3,2
+2011-01,United Kingdom,Royaume Uni,545912.68,967,645
+2011-01,Singapore,Autres pays,2053.07,1,1
+2011-02,Japan,Autres pays,5780.81,2,2
+2011-02,Finland,Autres pays,165.16,1,1
+2011-03,Channel Islands,Autres pays,3509.33,3,3
+2011-03,Greece,Autres pays,387.31,1,1
+2011-03,France,Autres pays,13684.95,25,17
+2011-04,Netherlands,Autres pays,2886.56,3,1
+2011-05,Belgium,Autres pays,2486.4,9,7
+2011-05,France,Autres pays,16166.48,37,28
+2011-05,Hong Kong,Autres pays,1966.16,1,0
+2011-06,United Kingdom,Royaume Uni,605155.83,1379,888
+2011-06,France,Autres pays,14962.41,31,25
+2011-06,Poland,Autres pays,263.65,2,2
+2011-07,Germany,Autres pays,14743.3,31,26
+2011-07,Switzerland,Autres pays,3510.76,6,4
+2011-07,Greece,Autres pays,321.24,1,1
+2011-07,Singapore,Autres pays,3949.32,1,1
+2011-07,Norway,Autres pays,770.07,1,1
+2011-08,Germany,Autres pays,17636.77,37,28
+2011-08,EIRE,Autres pays,18044.2,18,2
+2011-08,Italy,Autres pays,1838.95,4,3
+2011-08,Portugal,Autres pays,1221.4,1,1
+2011-08,Unspecified,Autres pays,531.03,2,2
+2011-09,Belgium,Autres pays,3779.02,7,7
+2011-09,Israel,Autres pays,423.73,1,0
+2011-09,Australia,Autres pays,5106.73,8,6
+2011-09,Norway,Autres pays,8398.94,6,5
+2011-09,Portugal,Autres pays,1377.22,3,3
+2011-11,Unspecified,Autres pays,965.75,2,0
+2011-12,France,Autres pays,6538.92,17,17
+2011-11,Poland,Autres pays,1361.23,2,2
+2011-01,Finland,Autres pays,769.02,2,2
+2011-02,Switzerland,Autres pays,2374.92,5,4
+2011-03,Italy,Autres pays,1676.81,3,3
+2011-04,Finland,Autres pays,1368.92,4,4
+2011-07,Sweden,Autres pays,6692.09,3,2
+2011-08,Denmark,Autres pays,195.15,1,1
+2011-09,Netherlands,Autres pays,26832.26,7,2
+2010-12,Iceland,Autres pays,711.79,1,1
+2011-01,Poland,Autres pays,613.22,1,1
+2011-02,Saudi Arabia,Autres pays,145.92,1,1
+2011-05,Unspecified,Autres pays,1055.87,2,1
+2011-05,Denmark,Autres pays,479.7,1,1
+2011-06,Sweden,Autres pays,676.0,3,3
+2011-09,Denmark,Autres pays,4510.16,3,3
+2011-03,Cyprus,Autres pays,938.39,1,1
+2011-04,European Community,Autres pays,155.4,1,1
+2011-07,Japan,Autres pays,3854.4,2,2
+2011-06,Japan,Autres pays,1607.04,1,1
+2011-07,Italy,Autres pays,147.1,1,1
+2010-12,Bahrain,Autres pays,205.74,1,0
+2011-02,Austria,Autres pays,438.36,2,2
+2011-06,Finland,Autres pays,289.56,1,1
+2010-12,Austria,Autres pays,157.2,1,1
+2011-09,Japan,Autres pays,112.08,1,1
